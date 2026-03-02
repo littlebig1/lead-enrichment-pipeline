@@ -1,0 +1,68 @@
+Lead Enrichment Processing Log
+Generated: 2026-03-02 22:12:44
+==================================================
+
+2026-03-02 22:11:22,649 [INFO] Enriching: Stripe
+2026-03-02 22:11:22,788 [INFO] DNS resolved: Stripe -> stripe.com
+2026-03-02 22:11:23,743 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Stripe "HTTP/1.1 200 OK"
+2026-03-02 22:11:24,498 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Stripe_(company) "HTTP/1.1 200 OK"
+2026-03-02 22:11:24,502 [INFO] Wikipedia hit for 'Stripe' via query 'Stripe (company)'
+2026-03-02 22:11:31,299 [INFO] HTTP Request: GET https://api.microlink.io?url=https://stripe.com "HTTP/1.1 200 OK"
+2026-03-02 22:11:31,329 [INFO] Microlink metadata fetched for stripe.com
+2026-03-02 22:11:31,332 [INFO] Enriching: Shopify
+2026-03-02 22:11:31,390 [INFO] DNS resolved: Shopify -> shopify.com
+2026-03-02 22:11:32,197 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Shopify "HTTP/1.1 200 OK"
+2026-03-02 22:11:32,200 [INFO] Wikipedia hit for 'Shopify' via query 'Shopify'
+2026-03-02 22:11:45,678 [INFO] HTTP Request: GET https://api.microlink.io?url=https://shopify.com "HTTP/1.1 200 OK"
+2026-03-02 22:11:45,719 [INFO] Microlink metadata fetched for shopify.com
+2026-03-02 22:11:45,723 [INFO] Enriching: Notion
+2026-03-02 22:11:45,807 [INFO] DNS resolved: Notion -> notion.com
+2026-03-02 22:11:46,557 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Notion "HTTP/1.1 200 OK"
+2026-03-02 22:11:47,317 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Notion_(company) "HTTP/1.1 404 Not Found"
+2026-03-02 22:11:48,141 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Notion_(software) "HTTP/1.1 200 OK"
+2026-03-02 22:11:48,144 [WARNING] No Wikipedia result for 'Notion'
+2026-03-02 22:11:56,707 [INFO] HTTP Request: GET https://api.microlink.io?url=https://notion.com "HTTP/1.1 200 OK"
+2026-03-02 22:11:56,777 [INFO] Microlink metadata fetched for notion.com
+2026-03-02 22:11:56,779 [INFO] Enriching: Figma
+2026-03-02 22:11:57,186 [INFO] DNS resolved: Figma -> figma.com
+2026-03-02 22:11:57,977 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Figma "HTTP/1.1 200 OK"
+2026-03-02 22:11:57,979 [INFO] Wikipedia hit for 'Figma' via query 'Figma'
+2026-03-02 22:11:59,286 [INFO] HTTP Request: GET https://api.microlink.io?url=https://figma.com "HTTP/1.1 200 OK"
+2026-03-02 22:11:59,328 [INFO] Microlink metadata fetched for figma.com
+2026-03-02 22:11:59,331 [INFO] Enriching: Vercel
+2026-03-02 22:11:59,417 [INFO] DNS resolved: Vercel -> vercel.com
+2026-03-02 22:12:00,038 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Vercel "HTTP/1.1 200 OK"
+2026-03-02 22:12:00,040 [INFO] Wikipedia hit for 'Vercel' via query 'Vercel'
+2026-03-02 22:12:01,427 [INFO] HTTP Request: GET https://api.microlink.io?url=https://vercel.com "HTTP/1.1 200 OK"
+2026-03-02 22:12:01,468 [INFO] Microlink metadata fetched for vercel.com
+2026-03-02 22:12:01,472 [INFO] Enriching: Canva
+2026-03-02 22:12:01,810 [INFO] DNS resolved: Canva -> canva.com
+2026-03-02 22:12:02,468 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Canva "HTTP/1.1 200 OK"
+2026-03-02 22:12:02,472 [INFO] Wikipedia hit for 'Canva' via query 'Canva'
+2026-03-02 22:12:09,041 [INFO] HTTP Request: GET https://api.microlink.io?url=https://canva.com "HTTP/1.1 200 OK"
+2026-03-02 22:12:09,077 [INFO] Microlink metadata fetched for canva.com
+2026-03-02 22:12:09,079 [INFO] Enriching: Airtable
+2026-03-02 22:12:09,157 [INFO] DNS resolved: Airtable -> airtable.com
+2026-03-02 22:12:09,947 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Airtable "HTTP/1.1 200 OK"
+2026-03-02 22:12:09,949 [INFO] Wikipedia hit for 'Airtable' via query 'Airtable'
+2026-03-02 22:12:17,459 [INFO] HTTP Request: GET https://api.microlink.io?url=https://airtable.com "HTTP/1.1 200 OK"
+2026-03-02 22:12:17,491 [INFO] Microlink metadata fetched for airtable.com
+2026-03-02 22:12:17,493 [INFO] Enriching: Zapier
+2026-03-02 22:12:17,586 [INFO] DNS resolved: Zapier -> zapier.com
+2026-03-02 22:12:18,349 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Zapier "HTTP/1.1 200 OK"
+2026-03-02 22:12:18,352 [INFO] Wikipedia hit for 'Zapier' via query 'Zapier'
+2026-03-02 22:12:25,709 [INFO] HTTP Request: GET https://api.microlink.io?url=https://zapier.com "HTTP/1.1 200 OK"
+2026-03-02 22:12:25,878 [INFO] Microlink metadata fetched for zapier.com
+2026-03-02 22:12:25,880 [INFO] Enriching: Twilio
+2026-03-02 22:12:26,167 [INFO] DNS resolved: Twilio -> twilio.com
+2026-03-02 22:12:27,959 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Twilio "HTTP/1.1 200 OK"
+2026-03-02 22:12:27,961 [INFO] Wikipedia hit for 'Twilio' via query 'Twilio'
+2026-03-02 22:12:35,328 [INFO] HTTP Request: GET https://api.microlink.io?url=https://twilio.com "HTTP/1.1 200 OK"
+2026-03-02 22:12:35,678 [INFO] Microlink metadata fetched for twilio.com
+2026-03-02 22:12:35,681 [INFO] Enriching: Datadog
+2026-03-02 22:12:35,988 [INFO] DNS resolved: Datadog -> datadog.com
+2026-03-02 22:12:37,941 [INFO] HTTP Request: GET https://en.wikipedia.org/api/rest_v1/page/summary/Datadog "HTTP/1.1 200 OK"
+2026-03-02 22:12:37,944 [INFO] Wikipedia hit for 'Datadog' via query 'Datadog'
+2026-03-02 22:12:44,918 [INFO] HTTP Request: GET https://api.microlink.io?url=https://datadog.com "HTTP/1.1 200 OK"
+2026-03-02 22:12:44,948 [INFO] Microlink metadata fetched for datadog.com
+2026-03-02 22:12:44,978 [INFO] Saved Excel: sample_output/enriched_leads.xlsx (10 leads)
